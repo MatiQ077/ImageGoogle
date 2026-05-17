@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Personal photos — never commit
+dataset/
+
+# Generated feature files — large binaries, slow to regenerate
+features/*.pkl
+indexes/*.pkl
+
+# Generated metadata — contains personal GPS / location data
+features/gps_metadata.csv
+features/rag_metadata.csv
+features/image_captions.csv
+features/ground_truth.json
+features/benchmark_results.json
+
+# Query results
+results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
